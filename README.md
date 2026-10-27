@@ -11,3 +11,4 @@
 | Repository | About | Stars |
 |---|---|---:|
 | [spotifast](https://github.com/crmne/spotifast) | Native, cross-platform Spotify music player built with Rust. | 8,081 |
+| [last30days-skill](https://github.com/mvanhorn/last30days-skill) | AI agent skill for researching recent topics across social platforms and the web. | 65,586 |
