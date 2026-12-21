@@ -19,7 +19,7 @@ My projects range from browser-based chess training with Stockfish and WebAssemb
 | [chess.io](https://github.com/Arthurandrealmeida/chess-io) · [Live demo](https://arthurandrealmeida.github.io/chess-io/) | Chess training with Stockfish, three million puzzles, opening study, and LAN multiplayer. | JavaScript, Stockfish, WebAssembly, WebRTC |
 | [ASCII Profile Studio](https://github.com/Arthurandrealmeida/Ascii-profile-studio) | Local editor for ASCII portraits and customizable terminal-inspired SVG profiles. | Python, Pillow, JavaScript, SVG |
 | [DevSchool Hub](https://github.com/Arthurandrealmeida/DevSchool-Hub) · [Live demo](https://arthurandrealmeida.github.io/DevSchool-Hub/) | Interactive study platform with ten educational games, coding exercises, and productivity tools. | HTML, CSS, JavaScript, D3.js |
-| [Frontend Projects](https://github.com/Arthurandrealmeida/Frontend-Projects-Portfolio) | Visual portfolio of product landing pages and creative motion studies. | GSAP (documented in the portfolio) |
+| [Frontend Projects](https://github.com/Arthurandrealmeida/Frontend-Projects-Portfolio) | Visual portfolio of product landing pages and creative motion studies. | GSAP |
 
 ## Open Source Contributions
 
@@ -47,4 +47,5 @@ My projects range from browser-based chess training with Stockfish and WebAssemb
 
 ## Connect
 
-- [Portfolio](https://portifolio-arthur.pages.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthur-andr%C3%A9-34b22b42a/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portifolio-arthur.pages.dev/)
