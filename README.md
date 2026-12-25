@@ -29,6 +29,7 @@ My projects range from browser-based chess training with Stockfish and WebAssemb
 | --- | --- | --- | --- |
 | [alethe-agents](https://github.com/Kc1t/alethe-agents) | Fixed overflow and wrapping of long task titles in the sidebar. | [#332](https://github.com/Kc1t/alethe-agents/pull/332) | Merged |
 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | Prevented empty qualifier-only topics from triggering unnecessary GitHub searches. | [#1282](https://github.com/mvanhorn/last30days-skill/pull/1282) | Merged |
+| [CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | Added a Brazilian Portuguese README translation. | [#2015](https://github.com/CodeGraphContext/CodeGraphContext/pull/2015) | Merged |
 
 ### Open for review
 
@@ -36,7 +37,6 @@ My projects range from browser-based chess training with Stockfish and WebAssemb
 | --- | --- | --- | --- |
 | [Qwen Code](https://github.com/QwenLM/qwen-code) | Improved diagnostics for malformed tool-call envelopes. | [#14222](https://github.com/QwenLM/qwen-code/pull/14222) | Open |
 | [Blender MCP](https://github.com/ahujasid/mcp-for-blender) | Proposed a fix to preserve queued socket responses after client half-close. | [#396](https://github.com/ahujasid/mcp-for-blender/pull/396) | Open |
-| [CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | Added a Brazilian Portuguese README translation. | [#2015](https://github.com/CodeGraphContext/CodeGraphContext/pull/2015) | Open |
 
 ## Technologies
 
