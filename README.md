@@ -16,6 +16,7 @@ My projects range from browser-based chess training with Stockfish and WebAssemb
 
 | Project | Description | Technologies |
 | --- | --- | --- |
+| [Chess Atlas](https://github.com/Arthurandrealmeida/chess-atlas) | Analyze games locally with Stockfish, explore opening patterns, and practice positions from your own games. | TypeScript, React, WebAssembly, IndexedDB |
 | [chess.io](https://github.com/Arthurandrealmeida/chess-io) · [Live demo](https://arthurandrealmeida.github.io/chess-io/) | Chess training with Stockfish, three million puzzles, opening study, and LAN multiplayer. | JavaScript, Stockfish, WebAssembly, WebRTC |
 | [ASCII Profile Studio](https://github.com/Arthurandrealmeida/Ascii-profile-studio) | Local editor for ASCII portraits and customizable terminal-inspired SVG profiles. | Python, Pillow, JavaScript, SVG |
 | [DevSchool Hub](https://github.com/Arthurandrealmeida/DevSchool-Hub) · [Live demo](https://arthurandrealmeida.github.io/DevSchool-Hub/) | Interactive study platform with ten educational games, coding exercises, and productivity tools. | HTML, CSS, JavaScript, D3.js |
